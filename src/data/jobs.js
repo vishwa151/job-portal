@@ -1,0 +1,57 @@
+const jobs=[
+    {
+        id:1,
+        title:"frontend Developer",
+        company:"TechCorp",
+        location:"Chennai",
+        role:"Developer",
+        type:"Full Time",
+        description:"We are looking for a skilled Frontend Developer with React experience. ",
+        skills:["React","CSS","JavaScript"],
+    },{
+         id:2,
+        title:"Backend Developer",
+        company:"Infosys",
+        location:"Bangalore",
+        role:"Developer",
+        type:"Full Time",
+        description:"Looking for Node.js Developer with database experience. ",
+        skills:["Node.js","MongoDB","JavaScript"],
+    },{
+         id:3,
+        title:"UI/UX Designer",
+        company:"Wipro",
+        location:"Coimbatore",
+        role:"Designer",
+        type:"Part Time",
+        description:"Creative designer needed for mobile and web projects. ",
+        skills:["Figma","Adobe XD","CSS"],
+    },{
+         id:4,
+        title:"Data Analyst",
+        company:"TCS",
+        location:"Chennai",
+        role:"Analyst",
+        type:"Full Time",
+        description:"Analyze business data and providde insights.",
+        skills:["SQL","Python","Excel"],
+    },{
+        id:5,
+        title:"React Developer",
+        company:"Zoho",
+        location:"Chennai",
+        role:"Developer",
+        type:"Full Time",
+        description:"Build modern web applications using React.",
+        skills:["React","Redux","CSS"]
+    },{
+        id:6,
+        title:"HR Executive",
+        company:"CTS",
+        location:"Hyderabad",
+        role:"HR",
+        type:"Full Time",
+        description:"Handle recruitment and employee management.",
+        skills:["Communication","MS Office","HR Tools"]
+    },
+    ];export default jobs;
